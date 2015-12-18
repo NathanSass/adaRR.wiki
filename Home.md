@@ -6,3 +6,6 @@ Welcome to the adaRR wiki!
 
 
 **Next Steps:** Connect react events to the room shape / next buttons that trigger/pass data to a http request function in the main react function which will converse with express and update state to trigger page2.
+
+
+***
