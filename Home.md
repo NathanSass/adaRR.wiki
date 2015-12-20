@@ -23,3 +23,5 @@ Welcome to the adaRR wiki!
 * Allow user to select one of these toilet configurations
 * Display sinks, and other things and allow the user to place these items. Validate their placement.
 
+***
+
