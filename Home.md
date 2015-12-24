@@ -30,14 +30,16 @@ Welcome to the adaRR wiki!
 
 **Current:** Able to choose a room shape, adjust the room size and currently working to located the door.
 
+**Next Steps:** Build the UI for inputting the door location. Then send to backend.
+
 **Small Victories:**
 *View code has been modularized and the router has been made more full featured to render specific pages and not reload the "layout portion"
 * UI has been built for adjusting room size and it works/looks good.
 * Built a good router that is flexible, deals with http calls nicely and updates the pages
 * Updated to a es6 compiler and used some class based syntaxes.
+* Have a stronger design pattern for the express/react relationship. Express accepts post requests and crunches numbers. React does the url manipulation to initialize and display the proper components when the succesfult http requests come back from express. 
 
 **Longerterm:**
-* build the UI for door location
 * send the room size to backend and get back a list of possible initial room configurations.
 * Output this to DOM
 * Allow user to select one of these toilet configurations
