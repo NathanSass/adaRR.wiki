@@ -26,3 +26,19 @@ Welcome to the adaRR wiki!
 
 ***
 
+12/25/2015
+
+**Current:** Able to choose a room shape, adjust the room size and currently working to located the door.
+
+**Small Victories:**
+*View code has been modularized and the router has been made more full featured to render specific pages and not reload the "layout portion"
+* UI has been built for adjusting room size and it works/looks good.
+* Built a good router that is flexible, deals with http calls nicely and updates the pages
+* Updated to a es6 compiler and used some class based syntaxes.
+
+**Longerterm:**
+* build the UI for door location
+* send the room size to backend and get back a list of possible initial room configurations.
+* Output this to DOM
+* Allow user to select one of these toilet configurations
+* Display sinks, and other things and allow the user to place these items. Validate their placement.
