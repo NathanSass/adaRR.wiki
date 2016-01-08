@@ -37,10 +37,30 @@ Welcome to the adaRR wiki!
 * UI has been built for adjusting room size and it works/looks good.
 * Built a good router that is flexible, deals with http calls nicely and updates the pages
 * Updated to a es6 compiler and used some class based syntaxes.
-* Have a stronger design pattern for the express/react relationship. Express accepts post requests and crunches numbers. React does the url manipulation to initialize and display the proper components when the succesfult http requests come back from express. 
+* Have a stronger design pattern for the express/react relationship. Express accepts post requests and crunches numbers. React does the url manipulation to initialize and display the proper components when the successful http requests come back from express. 
 
 **Longerterm:**
 * send the room size to backend and get back a list of possible initial room configurations.
 * Output this to DOM
 * Allow user to select one of these toilet configurations
 * Display sinks, and other things and allow the user to place these items. Validate their placement.
+
+***
+
+1/8/2016
+
+**Current:** Able to locate the door and then display all the possible toilet configurations. Also, the app is up on Heroku
+
+**Next Steps:** Design & develop the fixture validator.
+
+**Small Victories:**
+* (kind of large) Pushed app to Heroku. This turned out to be somewhat of a challenge.
+* Built a mock-up for the fixture validator on Sketch.
+* Updated UI to be more appealing.
+* Removed a fair amount of bugs by mocking data if it is invalid, this should be updated with error or redirect messages to the user.
+
+**Longerterm:**
+* This feature is rather large and it will be the main functionality of the app. From here, it is just adding more fixtures and more complicated fixtures.
+* Print the room with fixtures & add dimensions.
+* The code for html5 canvas creation & manipulation is currently all different but does similar things. A refactor of this would be highly beneficial. 
+***
